@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App background -->
+    <color name="background">#FFFFFF</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#000000</color>
+    <color name="text_secondary">#666666</color>
+
+    <!-- Button colors -->
+    <color name="button_bg">#DDDDDD</color>
+    <color name="button_text">#000000</color>
+
+    <!-- Feedback colors -->
+    <color name="correct_answer">#00AA00</color> <!-- green -->
+    <color name="wrong_answer">#FF0000</color> <!-- red -->
+
+    <!-- Score text color -->
+    <color name="score_text">#0000FF</color> <!-- blue -->
+</resources>

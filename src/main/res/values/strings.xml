@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SimpleQuiz</string>
+    <string name="reset_quiz">Reset Quiz</string>
+</resources>
